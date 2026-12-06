@@ -7,7 +7,7 @@ In this scenario, you are provided with AWS credentials. You need to enumerate p
 There is a detailed walkthrough on TryHackMe for this scenario: [SNS Secrets Walkthrough](https://tryhackme.com/jr/snssecretswalkthrough)
 
 ## Video Walkthrough
-[![SNS_Secrets Video Walkthrough](https://i9.ytimg.com/vi/LBkuZa6niR0/mqdefault.jpg?v=665d1bd4&sqp=CIiU97IG&rs=AOn4CLAyCbeb1g5M58sdghxtQlC_dZECLw)](https://www.youtube.com/watch?v=LBkuZa6niR0)
+[![SNS_Secrets Video Walkthrough](https://img.youtube.com/vi/LBkuZa6niR0/mqdefault.jpg)](https://www.youtube.com/watch?v=LBkuZa6niR0)
 
 ## Detailed Walkthrough
 
