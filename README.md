@@ -463,7 +463,7 @@ For features, much the same applies! Be specific in your request, and make sure 
 Contributions to CloudGoat are greatly appreciated. If you'd like to help make the project better, read on.
 
 1. **Creating a New Scenario**:
-   - We have provided a scenario template to help you get started quickly. The template includes the basic structure and necessary files for a CloudGoat scenario. You can find the scenario template [here](/scenarios/scenario_template).
+   - We have provided a scenario template to help you get started quickly. The template includes the basic structure and necessary files for a CloudGoat scenario. You can find the scenario template [here](cloudgoat/scenarios/aws/scenario_template).
    - **Steps to Create a New Scenario**:
      - **Copy the Template**: Copy the contents of the scenario template to a new directory named after your scenario.
      - **Modify the Template**: Replace the placeholder content in the template with the specifics of your new scenario.
